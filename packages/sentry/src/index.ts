@@ -1,0 +1,1 @@
+export { Sentry, type SentryCaptureOptions, type SentryOptions } from './Sentry.js';

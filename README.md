@@ -34,6 +34,7 @@
 | [`@teamnedbot/logger`](packages/logger)           | Logging, child loggers, transports and formatting                                                     |
 | [`@teamnedbot/http-client`](packages/http-client) | Shared HTTP client, retries, timeouts and error handling                                              |
 | [`@teamnedbot/postgresql`](packages/postgresql)   | PostgreSQL connection-pool management with Drizzle ORM integration                                    |
+| [`@teamnedbot/sentry`](packages/sentry)           | Node.js error reporting and tracing through the official Sentry SDK                                   |
 
 ## Requirements
 

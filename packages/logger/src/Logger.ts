@@ -33,9 +33,8 @@ const LEVELS: Record<LogLevel, number> = {
     verbose: 4
 };
 
-const COLOURS: Record<LogLevel | 'timestamp' | 'metadata', string> = {
+const COLOURS: Record<LogLevel | 'timestamp', string> = {
     timestamp: '\u001B[38;2;155;89;182m',
-    metadata: '\u001B[38;2;56;178;127m',
     error: '\u001B[31m',
     warn: '\u001B[38;2;241;196;15m',
     info: '\u001B[38;2;52;152;219m',
@@ -122,8 +121,8 @@ export class Logger {
             parts.push(this.colour(`[${this.formatDate(date)}]`, COLOURS.timestamp, useColours));
         }
 
-        if (metadata.source) parts.push(this.colour(`[${metadata.source}]`, COLOURS.metadata, useColours));
-        if (metadata.context) parts.push(this.colour(`[${metadata.context}]`, COLOURS.metadata, useColours));
+        if (metadata.source) parts.push(this.formatMetadata(metadata.source, COLOURS[level], useColours));
+        if (metadata.context) parts.push(this.formatMetadata(metadata.context, COLOURS[level], useColours));
 
         const output = message instanceof Error
             ? message.stack ?? message.message
@@ -151,6 +150,10 @@ export class Logger {
 
     private colour(value: string, colour: string, enabled: boolean): string {
         return enabled ? `${colour}${value}${RESET}` : value;
+    }
+
+    private formatMetadata(value: string, colour: string, enabled: boolean): string {
+        return enabled ? `[${colour}${value}${RESET}]` : `[${value}]`;
     }
 
     private resolveMetadata(options: LogOptions): { source?: string; context?: string } {

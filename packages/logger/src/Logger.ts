@@ -119,7 +119,11 @@ export class Logger {
                 throw new RangeError('timestamp must be a valid date');
             }
 
-            parts.push(this.colour(`[${this.formatDate(date)}]`, COLOURS.timestamp, useColours));
+            parts.push(
+                useColours
+                    ? `[${COLOURS.timestamp}${this.formatDate(date)}${RESET}]`
+                    : `[${this.formatDate(date)}]`
+            );
         }
 
         if (metadata.source) parts.push(this.formatMetadata(metadata.source, useColours));

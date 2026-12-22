@@ -39,7 +39,7 @@ export class HTTPClient {
     private readonly retryStatusCodes: number[];
 
     public constructor(options: HTTPClientOptions) {
-        this.logger = options.logger.child({ context: 'HTTP Client' });
+        this.logger = options.logger;
         this.userAgent = options.userAgent;
         this.timeout = options.timeout ?? 0;
         this.retries = options.retries ?? 0;

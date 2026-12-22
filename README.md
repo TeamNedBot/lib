@@ -58,6 +58,12 @@ Build all TypeScript workspace packages:
 npm run build
 ```
 
+Run the package tests:
+
+```bash
+npm test
+```
+
 Clean generated build output:
 
 ```bash

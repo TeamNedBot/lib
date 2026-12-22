@@ -15,7 +15,8 @@
         "clean": "tsc -b --clean",
         "lint": "eslint .",
         "lint:fix": "eslint . --fix",
-        "lint:strict": "eslint . --max-warnings=0"
+        "lint:strict": "eslint . --max-warnings=0",
+        "test": "node --test"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.0",

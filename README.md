@@ -25,6 +25,10 @@
 
 ## Packages
 
+| Package                                       | Purpose                                         |
+| --------------------------------------------- | ----------------------------------------------- |
+| [`@teamnedbot/constants`](packages/constants) | Shared constants, enums and standardised values |
+
 ## Requirements
 
 - Node.js 22 or later

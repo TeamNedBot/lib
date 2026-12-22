@@ -1,0 +1,10 @@
+.github/
+.vscode/
+.editorconfig
+.gitattributes
+.nvmrc
+eslint.config.mjs
+tsconfig.json
+tests/
+*.test.js
+*.spec.js

@@ -27,6 +27,7 @@
 
 | Package                                           | Purpose                                                                                               |
 | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [`@teamnedbot/types`](packages/types)             | Shared TypeScript utility types for packages and applications                                         |
 | [`@teamnedbot/constants`](packages/constants)     | Shared constants, enums and standardised values                                                       |
 | [`@teamnedbot/config`](packages/config)           | Read and validate application configuration from environment variables or another string-based source |
 | [`@teamnedbot/utils`](packages/utils)             | General-purpose utilities                                                                             |

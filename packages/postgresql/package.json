@@ -2,7 +2,6 @@
     "name": "@teamnedbot/postgresql",
     "version": "0.1.0",
     "description": "PostgreSQL connection-pool management with Drizzle ORM integration.",
-    "private": true,
     "type": "module",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
@@ -26,5 +25,8 @@
     },
     "devDependencies": {
         "@types/pg": "^8.15.5"
+    },
+    "publishConfig": {
+        "access": "public"
     }
 }

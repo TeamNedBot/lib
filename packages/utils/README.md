@@ -4,7 +4,9 @@ General-purpose shared utilities.
 
 ## Installation
 
-This package is part of the [`@teamnedbot/lib` monorepo](https://github.com/TeamNedBot/lib).
+```bash
+npm install @teamnedbot/utils
+```
 
 ## Usage
 

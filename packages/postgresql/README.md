@@ -6,10 +6,8 @@ This package owns a `pg.Pool` and exposes a typed Drizzle database instance. Eac
 
 ## Installation
 
-This package is part of the [`@teamnedbot/lib` monorepo](https://github.com/TeamNedBot/lib).
-
 ```bash
-npm install @teamnedbot/postgresql pg drizzle-orm
+npm install @teamnedbot/postgresql
 ```
 
 ## Usage

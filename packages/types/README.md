@@ -4,7 +4,9 @@ Shared TypeScript utility types for packages and applications.
 
 ## Installation
 
-This package is part of the [`@teamnedbot/lib` monorepo](https://github.com/TeamNedBot/lib).
+```bash
+npm install @teamnedbot/types
+```
 
 ## Usage
 

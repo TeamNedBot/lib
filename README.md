@@ -23,6 +23,12 @@
 
 `lib` is the monorepo for shared libraries used across the NedBot ecosystem. It uses npm workspaces to manage independently buildable packages from one repository.
 
+## Installation
+
+Each package is published publicly to the npm registry. Individual package manifests are publishable and configure public access. The root monorepo package remains private and is not published.
+
+Install packages from an application with `npm install @teamnedbot/<package>`, using the package name shown below. Package dependencies are installed automatically by npm.
+
 ## Packages
 
 | Package                                           | Purpose                                                                                               |

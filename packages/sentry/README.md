@@ -4,7 +4,9 @@ Node.js error reporting and tracing through the official Sentry SDK.
 
 ## Installation
 
-This package is part of the [`@teamnedbot/lib` monorepo](https://github.com/TeamNedBot/lib).
+```bash
+npm install @teamnedbot/sentry
+```
 
 ## Usage
 

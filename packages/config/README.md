@@ -4,7 +4,9 @@ Read and validate application configuration from environment variables or anothe
 
 ## Installation
 
-This package is part of the [`@teamnedbot/lib` monorepo](https://github.com/TeamNedBot/lib).
+```bash
+npm install @teamnedbot/config
+```
 
 ## Usage
 

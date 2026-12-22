@@ -2,7 +2,6 @@
     "name": "@teamnedbot/config",
     "version": "0.1.0",
     "description": "Read and validate application configuration from environment variables or another string-based source.",
-    "private": true,
     "type": "module",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
@@ -19,5 +18,8 @@
     "engines": {
         "node": ">=22.0.0"
     },
-    "sideEffects": false
+    "sideEffects": false,
+    "publishConfig": {
+        "access": "public"
+    }
 }

@@ -25,9 +25,10 @@
 
 ## Packages
 
-| Package                                       | Purpose                                         |
-| --------------------------------------------- | ----------------------------------------------- |
-| [`@teamnedbot/constants`](packages/constants) | Shared constants, enums and standardised values |
+| Package                                       | Purpose                                                                                               |
+| --------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [`@teamnedbot/constants`](packages/constants) | Shared constants, enums and standardised values                                                       |
+| [`@teamnedbot/config`](packages/config)       | Read and validate application configuration from environment variables or another string-based source |
 
 ## Requirements
 

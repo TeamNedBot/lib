@@ -32,6 +32,7 @@
 | [`@teamnedbot/utils`](packages/utils)             | General-purpose utilities                                                                             |
 | [`@teamnedbot/logger`](packages/logger)           | Logging, child loggers, transports and formatting                                                     |
 | [`@teamnedbot/http-client`](packages/http-client) | Shared HTTP client, retries, timeouts and error handling                                              |
+| [`@teamnedbot/postgresql`](packages/postgresql)   | PostgreSQL connection-pool management with Drizzle ORM integration                                    |
 
 ## Requirements
 

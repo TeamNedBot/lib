@@ -35,6 +35,9 @@
         },
         {
             "path": "./packages/http-client"
+        },
+        {
+            "path": "./packages/postgresql"
         }
     ]
 }

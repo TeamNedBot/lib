@@ -1,0 +1,30 @@
+{
+    "name": "@teamnedbot/postgresql",
+    "version": "0.1.0",
+    "description": "PostgreSQL connection-pool management with Drizzle ORM integration.",
+    "private": true,
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "default": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "engines": {
+        "node": ">=22.0.0"
+    },
+    "dependencies": {
+        "@teamnedbot/logger": "0.1.0",
+        "drizzle-orm": "^0.45.4",
+        "pg": "^8.16.3"
+    },
+    "devDependencies": {
+        "@types/pg": "^8.15.5"
+    }
+}

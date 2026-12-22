@@ -2,6 +2,21 @@
     "name": "@teamnedbot/types",
     "version": "0.1.0",
     "description": "Shared TypeScript utility types for packages and applications.",
+    "homepage": "https://github.com/TeamNedBot/lib/tree/master/packages/types#readme",
+    "bugs": {
+        "url": "https://github.com/TeamNedBot/lib/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/TeamNedBot/lib.git",
+        "directory": "packages/types"
+    },
+    "license": "MIT",
+    "author": {
+        "name": "Archie McVey",
+        "email": "archie@nedbot.org",
+        "url": "https://nedbot.org"
+    },
     "type": "module",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
@@ -15,6 +30,7 @@
     "files": [
         "dist"
     ],
+    "sideEffects": false,
     "engines": {
         "node": ">=22.0.0"
     },

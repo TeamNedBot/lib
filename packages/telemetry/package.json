@@ -2,6 +2,21 @@
     "name": "@teamnedbot/telemetry",
     "version": "0.1.0",
     "description": "OpenTelemetry metrics and distributed tracing for Node.js applications.",
+    "homepage": "https://github.com/TeamNedBot/lib/tree/master/packages/telemetry#readme",
+    "bugs": {
+        "url": "https://github.com/TeamNedBot/lib/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/TeamNedBot/lib.git",
+        "directory": "packages/telemetry"
+    },
+    "license": "MIT",
+    "author": {
+        "name": "Archie McVey",
+        "email": "archie@nedbot.org",
+        "url": "https://nedbot.org"
+    },
     "type": "module",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
@@ -15,11 +30,9 @@
     "files": [
         "dist"
     ],
+    "sideEffects": false,
     "engines": {
         "node": ">=22.0.0"
-    },
-    "publishConfig": {
-        "access": "public"
     },
     "dependencies": {
         "@opentelemetry/api": "^1.9.0",
@@ -30,5 +43,8 @@
         "@opentelemetry/sdk-node": "^0.223.3",
         "@opentelemetry/sdk-trace-base": "^2.12.2",
         "@teamnedbot/logger": "0.1.0"
+    },
+    "publishConfig": {
+        "access": "public"
     }
 }

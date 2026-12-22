@@ -37,7 +37,7 @@ Install packages from an application with `npm install @teamnedbot/<package>`, u
 | [`@teamnedbot/constants`](packages/constants)     | Shared constants, enums and standardised values                                                       |
 | [`@teamnedbot/config`](packages/config)           | Read and validate application configuration from environment variables or another string-based source |
 | [`@teamnedbot/utils`](packages/utils)             | General-purpose utilities                                                                             |
-| [`@teamnedbot/logger`](packages/logger)           | Logging, child loggers, transports and formatting                                                     |
+| [`@teamnedbot/logger`](packages/logger)           | Structured logging, child loggers and terminal formatting                                             |
 | [`@teamnedbot/http-client`](packages/http-client) | Shared HTTP client, retries, timeouts and error handling                                              |
 | [`@teamnedbot/postgresql`](packages/postgresql)   | PostgreSQL connection-pool management with Drizzle ORM integration                                    |
 | [`@teamnedbot/redis`](packages/redis)             | Redis connection management and shared Redis utilities                                                |

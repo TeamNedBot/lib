@@ -2,6 +2,21 @@
     "name": "@teamnedbot/scheduler",
     "version": "0.1.0",
     "description": "Redis-backed distributed scheduling for delayed and recurring jobs.",
+    "homepage": "https://github.com/TeamNedBot/lib/tree/master/packages/scheduler#readme",
+    "bugs": {
+        "url": "https://github.com/TeamNedBot/lib/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/TeamNedBot/lib.git",
+        "directory": "packages/scheduler"
+    },
+    "license": "MIT",
+    "author": {
+        "name": "Archie McVey",
+        "email": "archie@nedbot.org",
+        "url": "https://nedbot.org"
+    },
     "type": "module",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
@@ -15,15 +30,16 @@
     "files": [
         "dist"
     ],
+    "sideEffects": false,
     "engines": {
         "node": ">=22.0.0"
-    },
-    "publishConfig": {
-        "access": "public"
     },
     "dependencies": {
         "@teamnedbot/logger": "0.1.0",
         "@teamnedbot/redis": "0.1.0",
         "croner": "^9.1.0"
+    },
+    "publishConfig": {
+        "access": "public"
     }
 }

@@ -1,6 +1,6 @@
 # @teamnedbot/logger
 
-Logging, child loggers, transports and formatting.
+Structured logging, child loggers and terminal formatting.
 
 ## Installation
 

@@ -2,6 +2,21 @@
     "name": "@teamnedbot/constants",
     "version": "0.1.0",
     "description": "Shared constants, enums and standardised values.",
+    "homepage": "https://github.com/TeamNedBot/lib/tree/master/packages/constants#readme",
+    "bugs": {
+        "url": "https://github.com/TeamNedBot/lib/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/TeamNedBot/lib.git",
+        "directory": "packages/constants"
+    },
+    "license": "MIT",
+    "author": {
+        "name": "Archie McVey",
+        "email": "archie@nedbot.org",
+        "url": "https://nedbot.org"
+    },
     "type": "module",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
@@ -15,10 +30,10 @@
     "files": [
         "dist"
     ],
+    "sideEffects": false,
     "engines": {
         "node": ">=22.0.0"
     },
-    "sideEffects": false,
     "publishConfig": {
         "access": "public"
     }

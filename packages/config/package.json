@@ -2,6 +2,21 @@
     "name": "@teamnedbot/config",
     "version": "0.1.0",
     "description": "Read and validate application configuration from environment variables or another string-based source.",
+    "homepage": "https://github.com/TeamNedBot/lib/tree/master/packages/config#readme",
+    "bugs": {
+        "url": "https://github.com/TeamNedBot/lib/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/TeamNedBot/lib.git",
+        "directory": "packages/config"
+    },
+    "license": "MIT",
+    "author": {
+        "name": "Archie McVey",
+        "email": "archie@nedbot.org",
+        "url": "https://nedbot.org"
+    },
     "type": "module",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
@@ -15,10 +30,10 @@
     "files": [
         "dist"
     ],
+    "sideEffects": false,
     "engines": {
         "node": ">=22.0.0"
     },
-    "sideEffects": false,
     "publishConfig": {
         "access": "public"
     }

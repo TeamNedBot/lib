@@ -46,18 +46,18 @@ export class Config {
         if (value === undefined) return fallback;
 
         switch (value.trim().toLowerCase()) {
-            case 'true':
-            case '1':
-            case 'yes':
-            case 'on':
-                return true;
-            case 'false':
-            case '0':
-            case 'no':
-            case 'off':
-                return false;
-            default:
-                throw new ConfigError(key, 'must be a boolean');
+        case 'true':
+        case '1':
+        case 'yes':
+        case 'on':
+            return true;
+        case 'false':
+        case '0':
+        case 'no':
+        case 'off':
+            return false;
+        default:
+            throw new ConfigError(key, 'must be a boolean');
         }
     }
 

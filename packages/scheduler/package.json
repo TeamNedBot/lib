@@ -1,0 +1,29 @@
+{
+    "name": "@teamnedbot/scheduler",
+    "version": "0.1.0",
+    "description": "Redis-backed distributed scheduling for delayed and recurring jobs.",
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "default": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "engines": {
+        "node": ">=22.0.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "dependencies": {
+        "@teamnedbot/logger": "0.1.0",
+        "@teamnedbot/redis": "0.1.0",
+        "croner": "^9.1.0"
+    }
+}

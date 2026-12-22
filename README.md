@@ -43,6 +43,7 @@ Install packages from an application with `npm install @teamnedbot/<package>`, u
 | [`@teamnedbot/redis`](packages/redis)             | Redis connection management and shared Redis utilities                                                |
 | [`@teamnedbot/sentry`](packages/sentry)           | Node.js error reporting and tracing through the official Sentry SDK                                   |
 | [`@teamnedbot/telemetry`](packages/telemetry)     | OpenTelemetry metrics and distributed tracing for Node.js applications                                |
+| [`@teamnedbot/scheduler`](packages/scheduler)     | Redis-backed distributed scheduling for delayed and recurring jobs                                    |
 
 ## Requirements
 

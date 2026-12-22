@@ -1,0 +1,61 @@
+{
+    "compilerOptions": {
+        "target": "ES2023",
+        "lib": [
+            "ES2023"
+        ],
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "strict": true,
+        "noUncheckedIndexedAccess": true,
+        "exactOptionalPropertyTypes": true,
+        "forceConsistentCasingInFileNames": true,
+        "skipLibCheck": true,
+        "verbatimModuleSyntax": true,
+        "resolveJsonModule": true,
+        "declaration": true,
+        "declarationMap": true,
+        "sourceMap": true,
+        "composite": true,
+        "noEmit": false
+    },
+    "files": [],
+    "references": [
+        {
+            "path": "./packages/types"
+        },
+        {
+            "path": "./packages/schemas"
+        },
+        {
+            "path": "./packages/constants"
+        },
+        {
+            "path": "./packages/logger"
+        },
+        {
+            "path": "./packages/config"
+        },
+        {
+            "path": "./packages/utils"
+        },
+        {
+            "path": "./packages/sentry"
+        },
+        {
+            "path": "./packages/http-client"
+        },
+        {
+            "path": "./packages/postgresql"
+        },
+        {
+            "path": "./packages/redis"
+        },
+        {
+            "path": "./packages/telemetry"
+        },
+        {
+            "path": "./packages/scheduler"
+        }
+    ]
+}

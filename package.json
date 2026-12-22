@@ -1,0 +1,27 @@
+{
+    "name": "@teamnedbot/packages",
+    "version": "0.1.0",
+    "description": "Shared packages for the NedBot ecosystem.",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=22.0.0"
+    },
+    "workspaces": [
+        "packages/*"
+    ],
+    "scripts": {
+        "build": "tsc -b",
+        "clean": "tsc -b --clean",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "lint:strict": "eslint . --max-warnings=0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.0",
+        "eslint": "^10.6.0",
+        "globals": "^17.7.0",
+        "typescript": "^5.9.0",
+        "typescript-eslint": "^8.0.0"
+    }
+}

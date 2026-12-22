@@ -2,9 +2,9 @@
 
 Shared HTTP client, retries, timeouts and error handling.
 
-This package is part of the [`@teamnedbot` packages monorepo](https://github.com/TeamNedBot/lib).
-
 ## Installation
+
+This package is part of the [`@teamnedbot/lib` monorepo](https://github.com/TeamNedBot/lib).
 
 ```bash
 npm install @teamnedbot/http-client

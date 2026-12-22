@@ -21,7 +21,14 @@
     },
     "files": [],
     "references": [
-        { "path": "./packages/constants" },
-        { "path": "./packages/config" }
+        {
+            "path": "./packages/constants"
+        },
+        {
+            "path": "./packages/config"
+        },
+        {
+            "path": "./packages/utils"
+        }
     ]
 }

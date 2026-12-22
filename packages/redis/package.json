@@ -1,0 +1,28 @@
+{
+    "name": "@teamnedbot/redis",
+    "version": "0.1.0",
+    "description": "Redis connection management and shared Redis utilities.",
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "default": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "engines": {
+        "node": ">=22.0.0"
+    },
+    "dependencies": {
+        "@teamnedbot/logger": "0.1.0",
+        "redis": "^6.1.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}

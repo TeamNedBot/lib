@@ -40,6 +40,7 @@ Install packages from an application with `npm install @teamnedbot/<package>`, u
 | [`@teamnedbot/logger`](packages/logger)           | Logging, child loggers, transports and formatting                                                     |
 | [`@teamnedbot/http-client`](packages/http-client) | Shared HTTP client, retries, timeouts and error handling                                              |
 | [`@teamnedbot/postgresql`](packages/postgresql)   | PostgreSQL connection-pool management with Drizzle ORM integration                                    |
+| [`@teamnedbot/redis`](packages/redis)             | Redis connection management and shared Redis utilities                                                |
 | [`@teamnedbot/sentry`](packages/sentry)           | Node.js error reporting and tracing through the official Sentry SDK                                   |
 
 ## Requirements

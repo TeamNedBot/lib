@@ -43,6 +43,9 @@
             "path": "./packages/postgresql"
         },
         {
+            "path": "./packages/redis"
+        },
+        {
             "path": "./packages/sentry"
         }
     ]

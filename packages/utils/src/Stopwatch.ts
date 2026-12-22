@@ -1,10 +1,6 @@
 function now(): number {
     return (globalThis as typeof globalThis & { performance: { now: () => number } }).performance.now();
 }
-
-/**
- * Measures elapsed time using a monotonic clock
- */
 export class Stopwatch {
     private startedAt: number | undefined;
     private elapsedTime = 0;

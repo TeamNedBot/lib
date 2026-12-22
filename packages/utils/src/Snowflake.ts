@@ -1,6 +1,3 @@
-/**
- * Generates and deconstructs snowflakes using a custom epoch and worker ID
- */
 export class Snowflake {
     private static readonly TIMESTAMP_BITS = 41n;
     private static readonly WORKER_BITS = 10n;
@@ -16,9 +13,6 @@ export class Snowflake {
     private lastTimestamp = -1;
     private sequence = 0n;
 
-    /**
-     * Creates a snowflake generator for a worker
-     */
     public constructor(options: { epoch: number; workerId: number }) {
         if (!Number.isSafeInteger(options.epoch) || options.epoch < 0) {
             throw new RangeError('epoch must be a non-negative safe integer');

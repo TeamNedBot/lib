@@ -32,6 +32,9 @@
         },
         {
             "path": "./packages/logger"
+        },
+        {
+            "path": "./packages/http-client"
         }
     ]
 }

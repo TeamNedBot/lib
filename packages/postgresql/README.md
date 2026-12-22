@@ -29,6 +29,7 @@ const { schema, tables } = await new SchemaLoader(
 
 const database = new PostgreSQL({
     logger,
+    onError: (error) => ned.reportError(error),
     connection: {
         host: process.env.POSTGRES_HOST,
         port: Number(process.env.POSTGRES_PORT ?? 5432),
@@ -92,12 +93,14 @@ Create one instance per database. Each instance owns its own pool and Drizzle cl
 ```ts
 const apiDatabase = new PostgreSQL({
     logger,
+    onError: (error) => ned.reportError(error),
     connection: apiConnection,
     schema: apiSchema,
 });
 
 const botDatabase = new PostgreSQL({
     logger,
+    onError: (error) => ned.reportError(error),
     connection: botConnection,
     schema: botSchema,
 });
@@ -105,11 +108,14 @@ const botDatabase = new PostgreSQL({
 
 ## API
 
-- `pool` — underlying `pg.Pool`
-- `db` — Drizzle `NodePgDatabase`
-- `connect()` — verifies connectivity
-- `transaction(callback)` — executes a Drizzle transaction
-- `status()` — reports pool state and counts
-- `disconnect()` — closes the pool
+- `pool` - underlying `pg.Pool`
+- `db` - Drizzle `NodePgDatabase`
+- `connect()` - verifies connectivity
+- `transaction(callback)` - executes a Drizzle transaction
+- `status()` - reports pool state and counts
+- `disconnect()` - closes the pool
+- `onError` - required callback for asynchronous pool errors; the application decides how to report them
 
 The caller is responsible for calling `disconnect()` during application shutdown.
+
+Pool errors that occur asynchronously are passed to `onError`. Connection and query operations continue to reject their promises when they fail. The application owns error reporting; this package does not log errors.

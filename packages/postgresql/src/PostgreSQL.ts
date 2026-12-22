@@ -4,6 +4,7 @@ import type { Logger } from '@teamnedbot/logger';
 
 export interface PostgreSQLOptions {
     logger: Logger;
+    onError: (error: Error) => void;
     connection: PoolConfig;
     schema?: Record<string, unknown>;
     pool?: Omit<PoolConfig, 'connectionString' | 'user' | 'password' | 'host' | 'port' | 'database' | 'ssl'>;
@@ -39,7 +40,7 @@ export class PostgreSQL<TSchema extends Record<string, unknown> = Record<string,
         });
 
         this.pool.on('error', error => {
-            this.logger.error(error);
+            options.onError(error);
         });
     }
 

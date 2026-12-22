@@ -34,8 +34,8 @@ console.log(response.status, response.data);
 
 | Option             | Description                                                      | Default                                  |
 | ------------------ | ---------------------------------------------------------------- | ---------------------------------------- |
-| `logger`           | Required logger used for request messages                        | —                                        |
-| `userAgent`        | User-Agent header sent with every request                        | —                                        |
+| `logger`           | Required logger used for request messages                        | -                                        |
+| `userAgent`        | User-Agent header sent with every request                        | -                                        |
 | `timeout`          | Request timeout in milliseconds; `0` disables it                 | `0`                                      |
 | `retries`          | Number of retries for eligible requests                          | `0`                                      |
 | `retryDelay`       | Base retry delay in milliseconds; increases linearly per attempt | `500`                                    |

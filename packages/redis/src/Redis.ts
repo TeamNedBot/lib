@@ -5,6 +5,7 @@ export type RedisClient = RedisClientType;
 
 export interface RedisOptions {
     logger: Logger;
+    onError: (error: Error) => void;
     url?: string;
     socket?: RedisClientOptions['socket'];
     username?: string;
@@ -54,7 +55,7 @@ export class Redis {
 
         client.on('ready', () => this.logger.debug('Connected to Redis'));
         client.on('end', () => this.logger.debug('Disconnected from Redis'));
-        client.on('error', error => this.logger.error(error));
+        client.on('error', error => this.options.onError(error));
 
         this.connectPromise = client.connect().then(() => undefined);
 
@@ -116,7 +117,7 @@ export class Redis {
                 await this.require().ping();
                 latency = Date.now() - started;
             } catch (error) {
-                this.logger.debug(`Redis health check failed: ${error instanceof Error ? error.message : String(error)}`);
+                this.options.onError(error instanceof Error ? error : new Error(String(error)));
             }
         }
 
@@ -145,7 +146,7 @@ export class Redis {
         if (!this.subscriber) {
             const subscriber = this.client.duplicate();
             this.subscriber = subscriber;
-            subscriber.on('error', error => this.logger.error(error));
+            subscriber.on('error', error => this.options.onError(error));
             this.subscriberConnectPromise = subscriber.connect().then(() => undefined);
 
             try {

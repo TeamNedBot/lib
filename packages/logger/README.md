@@ -2,7 +2,7 @@
 
 Logging, child loggers, transports and formatting.
 
-This package is part of the [`@teamnedbot` packages monorepo](https://github.com/TeamNedBot/packages).
+This package is part of the [`@teamnedbot` packages monorepo](https://github.com/TeamNedBot/lib).
 
 ## Installation
 

@@ -4,7 +4,7 @@ Shared constants, enums and standardised values.
 
 ## Installation
 
-This package is part of the [`@teamnedbot` packages monorepo](https://github.com/TeamNedBot/packages).
+This package is part of the [`@teamnedbot` packages monorepo](https://github.com/TeamNedBot/lib).
 
 ## Usage
 

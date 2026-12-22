@@ -1,19 +1,19 @@
 <div align="center">
 <img src="https://cdn.nedbot.org/icons/blue.png" width="112" alt="NedBot logo">
 
-<h1>@TeamNedBot/packages</h1>
+<h1>@TeamNedBot/lib</h1>
 <p><strong>Shared packages for the NedBot ecosystem.</strong></p>
 
 <p>
     <a href="https://discord.gg/pMQh2fdCV5"><img src="https://img.shields.io/badge/Discord-Join%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord server"></a>
-    <a href="https://github.com/TeamNedBot/packages"><img src="https://img.shields.io/github/stars/TeamNedBot/packages?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>
-    <a href="https://github.com/TeamNedBot/packages/fork"><img src="https://img.shields.io/github/forks/TeamNedBot/packages?style=for-the-badge&logo=github&label=Forks" alt="GitHub forks"></a>
+    <a href="https://github.com/TeamNedBot/lib"><img src="https://img.shields.io/github/stars/TeamNedBot/lib?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>
+    <a href="https://github.com/TeamNedBot/lib/fork"><img src="https://img.shields.io/github/forks/TeamNedBot/lib?style=for-the-badge&logo=github&label=Forks" alt="GitHub forks"></a>
 </p>
 <p>
-    <a href="https://github.com/TeamNedBot/packages/issues"><img src="https://img.shields.io/github/issues/TeamNedBot/packages?style=flat-square&logo=github" alt="GitHub issues"></a>
-    <a href="https://github.com/TeamNedBot/packages/blob/master/LICENSE"><img src="https://img.shields.io/github/license/TeamNedBot/packages?style=flat-square" alt="License"></a>
-    <a href="https://github.com/TeamNedBot/packages/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/TeamNedBot/packages/ci.yml?branch=master&style=flat-square&logo=githubactions&label=CI" alt="CI status"></a>
-    <a href="https://github.com/TeamNedBot/packages/commits/master"><img src="https://img.shields.io/github/last-commit/TeamNedBot/packages?style=flat-square&logo=git" alt="Last commit"></a>
+    <a href="https://github.com/TeamNedBot/lib/issues"><img src="https://img.shields.io/github/issues/TeamNedBot/lib?style=flat-square&logo=github" alt="GitHub issues"></a>
+    <a href="https://github.com/TeamNedBot/lib/blob/master/LICENSE"><img src="https://img.shields.io/github/license/TeamNedBot/lib?style=flat-square" alt="License"></a>
+    <a href="https://github.com/TeamNedBot/lib/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/TeamNedBot/lib/ci.yml?branch=master&style=flat-square&logo=githubactions&label=CI" alt="CI status"></a>
+    <a href="https://github.com/TeamNedBot/lib/commits/master"><img src="https://img.shields.io/github/last-commit/TeamNedBot/lib?style=flat-square&logo=git" alt="Last commit"></a>
 </p>
 </div>
 
@@ -21,7 +21,7 @@
 
 ## Overview
 
-`packages` is the monorepo for shared libraries used across the NedBot ecosystem. It uses npm workspaces to manage independently buildable packages from one repository.
+`lib` is the monorepo for shared libraries used across the NedBot ecosystem. It uses npm workspaces to manage independently buildable packages from one repository.
 
 ## Packages
 

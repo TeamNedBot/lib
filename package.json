@@ -1,5 +1,5 @@
 {
-    "name": "@teamnedbot/packages",
+    "name": "@teamnedbot/lib",
     "version": "0.1.0",
     "description": "Shared packages for the NedBot ecosystem.",
     "private": true,

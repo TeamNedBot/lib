@@ -1,7 +1,7 @@
 {
     "name": "@teamnedbot/constants",
     "version": "0.1.0",
-    "description": "Shared runtime constants used across the NedBot ecosystem.",
+    "description": "Shared constants, enums and standardised values.",
     "private": true,
     "type": "module",
     "main": "./dist/index.js",

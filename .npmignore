@@ -5,6 +5,12 @@
 .nvmrc
 eslint.config.mjs
 tsconfig.json
+
 tests/
 *.test.js
 *.spec.js
+*.tsbuildinfo
+
+.env
+.env.*
+!.env.example
